@@ -9,7 +9,7 @@ using System.Runtime.InteropServices;
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
-[assembly: AssemblyProduct("ordo-video-cropper")]
+[assembly: AssemblyProduct("ordo video cropper")]
 [assembly: AssemblyCopyright("Copyright © jebbidan  2026")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
