@@ -58,6 +58,7 @@
             this.videoTextbox.TabIndex = 0;
             this.videoTextbox.DragDrop += new System.Windows.Forms.DragEventHandler(this.videoTextbox_DragDrop);
             this.videoTextbox.DragEnter += new System.Windows.Forms.DragEventHandler(this.videoTextbox_DragEnter);
+            this.videoTextbox.KeyDown += new System.Windows.Forms.KeyEventHandler(this.videoTextbox_KeyDown);
             // 
             // label1
             // 
@@ -93,6 +94,7 @@
             this.outputFolderTextbox.TabIndex = 3;
             this.outputFolderTextbox.DragDrop += new System.Windows.Forms.DragEventHandler(this.outputFolderTextbox_DragDrop);
             this.outputFolderTextbox.DragEnter += new System.Windows.Forms.DragEventHandler(this.outputFolderTextbox_DragEnter);
+            this.outputFolderTextbox.KeyDown += new System.Windows.Forms.KeyEventHandler(this.outputFolderTextbox_KeyDown);
             // 
             // comboBox1
             // 

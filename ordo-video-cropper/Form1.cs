@@ -3,8 +3,10 @@ using System.Diagnostics;
 using System.Drawing;
 using System.IO;
 using System.Text.RegularExpressions;
+using System.Windows.Controls;
 using System.Windows.Forms;
 using testProgramCsharp;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace ordo_video_cropper
 {
@@ -164,6 +166,8 @@ namespace ordo_video_cropper
 
         private async void button1_Click(object sender, System.EventArgs e)
         {
+            statusTextbox.Clear();
+
             if (!File.Exists(videoTextbox.Text) || string.IsNullOrWhiteSpace(outputFolderTextbox.Text))
             {
                 MessageBox.Show("Please ensure input and output paths are valid.");
@@ -309,6 +313,24 @@ namespace ordo_video_cropper
             };
 
             notifyIcon.ShowBalloonTip(5000, "Cropping Finished", "Click here to view the video.", ToolTipIcon.Info);
+        }
+
+        private void videoTextbox_KeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.Enter)
+            {
+                LoadVideoIntoPlayer();
+            }
+        }
+
+        private void outputFolderTextbox_KeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.Enter)
+            {
+                e.SuppressKeyPress = true;
+                string fileName = Path.GetFileName(videoTextbox.Text);
+                outputFolderTextbox.AppendText("\\" + fileName);
+            }
         }
     }
 }
