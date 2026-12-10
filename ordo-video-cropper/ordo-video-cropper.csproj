@@ -91,6 +91,7 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="ffmpeg.exe" />
+    <None Include="Resources\ordovideocropper_icon.ico" />
     <None Include="Resources\open-folder.png" />
   </ItemGroup>
   <ItemGroup>
